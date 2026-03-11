@@ -1,0 +1,14 @@
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\String em ordem invertida\bin\Debug\net10.0-windows\String em ordem invertida.exe
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\String em ordem invertida\bin\Debug\net10.0-windows\String em ordem invertida.deps.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\String em ordem invertida\bin\Debug\net10.0-windows\String em ordem invertida.runtimeconfig.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\String em ordem invertida\bin\Debug\net10.0-windows\String em ordem invertida.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\String em ordem invertida\bin\Debug\net10.0-windows\String em ordem invertida.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\String em ordem invertida\obj\Debug\net10.0-windows\String em ordem invertida.GeneratedMSBuildEditorConfig.editorconfig
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\String em ordem invertida\obj\Debug\net10.0-windows\String em ordem invertida.AssemblyInfoInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\String em ordem invertida\obj\Debug\net10.0-windows\String em ordem invertida.AssemblyInfo.cs
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\String em ordem invertida\obj\Debug\net10.0-windows\String em ordem invertida.csproj.CoreCompileInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\String em ordem invertida\obj\Debug\net10.0-windows\String em ordem invertida.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\String em ordem invertida\obj\Debug\net10.0-windows\refint\String em ordem invertida.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\String em ordem invertida\obj\Debug\net10.0-windows\String em ordem invertida.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\String em ordem invertida\obj\Debug\net10.0-windows\String em ordem invertida.genruntimeconfig.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\String em ordem invertida\obj\Debug\net10.0-windows\ref\String em ordem invertida.dll
